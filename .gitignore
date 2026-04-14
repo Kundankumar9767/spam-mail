@@ -1,0 +1,8 @@
+venv/
+airflow-venv/
+__pycache__/
+*.pyc
+mlruns/
+*.db
+.env
+data/
